@@ -13,7 +13,7 @@
     "time": 101,
     "timeDay": 257,
     "timeWeek": 171,
-    "timeMonth": 149,
+    "timeMonth": 151,
     "timeYear": 103,
     "dailyMinutesDown": {
       "2026-01-05": 47,
@@ -43,7 +43,7 @@
     "time": 267,
     "timeDay": 273,
     "timeWeek": 167,
-    "timeMonth": 159,
+    "timeMonth": 162,
     "timeYear": 268,
     "dailyMinutesDown": {
       "2026-01-05": 47,
@@ -60,18 +60,20 @@
     "url": "https://app.compliance.com.co/validador/healthBatchCaller/healthChecks/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.compliance.com.co.ico",
     "slug": "compliance-batch-caller",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 213,
-    "timeDay": 247,
-    "timeWeek": 160,
+    "timeDay": 169,
+    "timeWeek": 152,
     "timeMonth": 144,
     "timeYear": 213,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-26": 1
+    }
   },
   {
     "name": "Compliance - WebService",
@@ -109,7 +111,7 @@
     "time": 226,
     "timeDay": 333,
     "timeWeek": 209,
-    "timeMonth": 199,
+    "timeMonth": 198,
     "timeYear": 225,
     "dailyMinutesDown": {}
   },
@@ -127,8 +129,8 @@
     "time": 564,
     "timeDay": 697,
     "timeWeek": 462,
-    "timeMonth": 503,
-    "timeYear": 562,
+    "timeMonth": 506,
+    "timeYear": 561,
     "dailyMinutesDown": {
       "2026-08-07": 100,
       "2026-08-08": 121,
