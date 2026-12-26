@@ -44,7 +44,7 @@
     "timeDay": 273,
     "timeWeek": 167,
     "timeMonth": 162,
-    "timeYear": 268,
+    "timeYear": 269,
     "dailyMinutesDown": {
       "2026-01-05": 47,
       "2026-01-08": 25,
@@ -60,19 +60,19 @@
     "url": "https://app.compliance.com.co/validador/healthBatchCaller/healthChecks/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.compliance.com.co.ico",
     "slug": "compliance-batch-caller",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.87%",
+    "uptimeDay": "70.08%",
+    "uptimeWeek": "95.73%",
+    "uptimeMonth": "99.02%",
+    "uptimeYear": "99.87%",
     "time": 213,
-    "timeDay": 169,
-    "timeWeek": 152,
-    "timeMonth": 144,
+    "timeDay": 188,
+    "timeWeek": 160,
+    "timeMonth": 146,
     "timeYear": 213,
     "dailyMinutesDown": {
-      "2026-12-26": 1
+      "2026-12-26": 431
     }
   },
   {
@@ -90,7 +90,7 @@
     "timeDay": 226,
     "timeWeek": 164,
     "timeMonth": 139,
-    "timeYear": 79,
+    "timeYear": 80,
     "dailyMinutesDown": {
       "2026-01-05": 47,
       "2026-02-27": 20,
