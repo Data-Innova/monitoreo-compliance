@@ -13,7 +13,7 @@
     "time": 104,
     "timeDay": 228,
     "timeWeek": 176,
-    "timeMonth": 154,
+    "timeMonth": 153,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-05": 47,
@@ -35,15 +35,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.compliance.com.co.ico",
     "slug": "compliance-batch",
     "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.96%",
+    "uptime": "99.95%",
+    "uptimeDay": "94.22%",
+    "uptimeWeek": "99.17%",
+    "uptimeMonth": "99.81%",
+    "uptimeYear": "99.94%",
     "time": 271,
     "timeDay": 10253,
     "timeWeek": 1580,
-    "timeMonth": 474,
+    "timeMonth": 483,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-01-05": 47,
@@ -53,7 +53,7 @@
       "2026-02-27": 41,
       "2026-03-13": 40,
       "2026-03-19": 19,
-      "2026-12-31": 1
+      "2026-12-31": 83
     }
   },
   {
@@ -70,7 +70,7 @@
     "time": 212,
     "timeDay": 243,
     "timeWeek": 157,
-    "timeMonth": 146,
+    "timeMonth": 145,
     "timeYear": 212,
     "dailyMinutesDown": {
       "2026-12-26": 431
@@ -90,7 +90,7 @@
     "time": 80,
     "timeDay": 214,
     "timeWeek": 142,
-    "timeMonth": 139,
+    "timeMonth": 138,
     "timeYear": 81,
     "dailyMinutesDown": {
       "2026-01-05": 47,
@@ -112,7 +112,7 @@
     "time": 225,
     "timeDay": 296,
     "timeWeek": 218,
-    "timeMonth": 197,
+    "timeMonth": 192,
     "timeYear": 224,
     "dailyMinutesDown": {}
   },
@@ -130,7 +130,7 @@
     "time": 560,
     "timeDay": 549,
     "timeWeek": 531,
-    "timeMonth": 505,
+    "timeMonth": 507,
     "timeYear": 557,
     "dailyMinutesDown": {
       "2026-08-07": 100,
